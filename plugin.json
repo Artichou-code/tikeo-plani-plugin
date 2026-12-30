@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tikeo-plani",
+  "displayName": "Tikeo & Plani",
+  "version": "1.0.0",
+  "description": "Manage classes, 1-to-1 appointments, QR event ticketing, credit packs, promo codes, and loyalty cards for studios and independent teachers.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit my studio setup and list what is missing to go live",
+    "Create a weekly class schedule and preview the plan with dry_run first",
+    "Summarize my bookings, fill rate, and revenue from the last 30 days"
+  ],
+  "author": {
+    "name": "ART-créa",
+    "url": "https://plani.art-crea.fr"
+  },
+  "homepage": "https://plani.art-crea.fr",
+  "repository": "https://github.com/Artichou-code/tikeo-plani-plugin",
+  "license": "MIT",
+  "keywords": [
+    "booking",
+    "scheduling",
+    "ticketing",
+    "studio",
+    "classes",
+    "appointments",
+    "qr-tickets",
+    "loyalty",
+    "stripe"
+  ]
+}
