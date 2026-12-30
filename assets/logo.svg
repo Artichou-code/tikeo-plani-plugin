@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 216 216" role="img" aria-label="Tikeo &amp; Plani">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="15 -20 184 184" role="img" aria-label="Tikeo &amp; Plani">
   <defs>
     <linearGradient id="tikeo-grad" x1="0%" y1="0%" x2="15%" y2="100%">
       <stop offset="0%" stop-color="#FCE79C" />
@@ -13,47 +13,45 @@
     </linearGradient>
   </defs>
 
-  <g transform="translate(0, 38)">
-    <!-- TIKEO (gauche, clin d'oeil) -->
-    <g transform="translate(8, 10) rotate(-8 62 60)">
-      <path d="M18 32 Q18 24 26 24 L76 24 A5 5 0 0 0 86 24 L98 24 Q106 24 106 32 L106 49 A9.5 9.5 0 0 0 106 68 L106 88 Q106 96 98 96 L86 96 A5 5 0 0 0 76 96 L26 96 Q18 96 18 88 L18 68 A9.5 9.5 0 0 0 18 49 Z"
-            fill="url(#tikeo-grad)" stroke="#75520A" stroke-width="3.2" stroke-linejoin="round" />
-      <path d="M27 28 L74 28 M88 28 L97 28" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.95" />
-      <line x1="81" y1="31" x2="81" y2="89" stroke="#FFFFFF" stroke-width="2.6" stroke-dasharray="4.5 4.5" stroke-linecap="round" opacity="0.96" />
-      <g fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.92">
-        <line x1="28" y1="78" x2="67" y2="78" />
-        <line x1="28" y1="84" x2="57" y2="84" />
-        <line x1="28" y1="90" x2="46" y2="90" />
-      </g>
-      <ellipse cx="41" cy="51" rx="7.2" ry="8" fill="#FFFFFF" />
-      <ellipse cx="41" cy="51" rx="5.4" ry="6.2" fill="#0F2752" />
-      <circle cx="39.1" cy="48.9" r="2.1" fill="#FFFFFF" />
-      <circle cx="42.9" cy="52.9" r="0.85" fill="#FFFFFF" opacity="0.85" />
-      <path d="M60.5 52 Q67 45.5 73.5 52" fill="none" stroke="#0F2752" stroke-width="3.4" stroke-linecap="round" />
-      <path d="M45.5 61 Q55 70 64 59.5 Q55 63 45.5 61 Z" fill="#FFFFFF" stroke="#0F2752" stroke-width="2.5" stroke-linejoin="round" />
+  <!-- TIKEO (gauche, clin d'oeil) -->
+  <g transform="translate(8, 10) rotate(-8 62 60)">
+    <path d="M18 32 Q18 24 26 24 L76 24 A5 5 0 0 0 86 24 L98 24 Q106 24 106 32 L106 49 A9.5 9.5 0 0 0 106 68 L106 88 Q106 96 98 96 L86 96 A5 5 0 0 0 76 96 L26 96 Q18 96 18 88 L18 68 A9.5 9.5 0 0 0 18 49 Z"
+          fill="url(#tikeo-grad)" stroke="#75520A" stroke-width="3.2" stroke-linejoin="round" />
+    <path d="M27 28 L74 28 M88 28 L97 28" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" opacity="0.95" />
+    <line x1="81" y1="31" x2="81" y2="89" stroke="#FFFFFF" stroke-width="2.6" stroke-dasharray="4.5 4.5" stroke-linecap="round" opacity="0.96" />
+    <g fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.92">
+      <line x1="28" y1="78" x2="67" y2="78" />
+      <line x1="28" y1="84" x2="57" y2="84" />
+      <line x1="28" y1="90" x2="46" y2="90" />
     </g>
+    <ellipse cx="41" cy="51" rx="7.2" ry="8" fill="#FFFFFF" />
+    <ellipse cx="41" cy="51" rx="5.4" ry="6.2" fill="#0F2752" />
+    <circle cx="39.1" cy="48.9" r="2.1" fill="#FFFFFF" />
+    <circle cx="42.9" cy="52.9" r="0.85" fill="#FFFFFF" opacity="0.85" />
+    <path d="M60.5 52 Q67 45.5 73.5 52" fill="none" stroke="#0F2752" stroke-width="3.4" stroke-linecap="round" />
+    <path d="M45.5 61 Q55 70 64 59.5 Q55 63 45.5 61 Z" fill="#FFFFFF" stroke="#0F2752" stroke-width="2.5" stroke-linejoin="round" />
+  </g>
 
-    <!-- PLANI (droite, sourire) -->
-    <g transform="translate(88, 14) rotate(8 62 60)">
-      <rect x="20" y="22" width="80" height="80" rx="14" ry="14" fill="url(#plani-grad)" stroke="#093A44" stroke-width="3.2" />
-      <path d="M23 36 L97 36" fill="none" stroke="#FFFFFF" stroke-width="2.6" opacity="0.90" />
-      <g>
-        <rect x="33.8" y="12" width="8.4" height="18" rx="4.2" ry="4.2" fill="#093A44" />
-        <line x1="36.7" y1="16" x2="36.7" y2="24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.48" />
-        <rect x="77.8" y="12" width="8.4" height="18" rx="4.2" ry="4.2" fill="#093A44" />
-        <line x1="80.7" y1="16" x2="80.7" y2="24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.48" />
-      </g>
-      <g fill="#FFFFFF" opacity="0.95">
-        <rect x="31" y="73" width="14.5" height="9" rx="2.4" ry="2.4" />
-        <rect x="52" y="73" width="14.5" height="9" rx="2.4" ry="2.4" />
-        <rect x="73" y="73" width="14.5" height="9" rx="2.4" ry="2.4" />
-        <rect x="31" y="85.5" width="14.5" height="9" rx="2.4" ry="2.4" />
-        <rect x="52" y="85.5" width="14.5" height="9" rx="2.4" ry="2.4" />
-        <rect x="73" y="85.5" width="14.5" height="9" rx="2.4" ry="2.4" />
-      </g>
-      <path d="M40.5 51 Q47 42.5 53.5 51" fill="none" stroke="#0F2752" stroke-width="3.4" stroke-linecap="round" />
-      <path d="M66.5 51 Q73 42.5 79.5 51" fill="none" stroke="#0F2752" stroke-width="3.4" stroke-linecap="round" />
-      <path d="M55.5 55.5 Q60 59.5 64.5 55.5" fill="none" stroke="#0F2752" stroke-width="2.8" stroke-linecap="round" />
+  <!-- PLANI (droite, sourire) -->
+  <g transform="translate(88, 14) rotate(8 62 60)">
+    <rect x="20" y="22" width="80" height="80" rx="14" ry="14" fill="url(#plani-grad)" stroke="#093A44" stroke-width="3.2" />
+    <path d="M23 36 L97 36" fill="none" stroke="#FFFFFF" stroke-width="2.6" opacity="0.90" />
+    <g>
+      <rect x="33.8" y="12" width="8.4" height="18" rx="4.2" ry="4.2" fill="#093A44" />
+      <line x1="36.7" y1="16" x2="36.7" y2="24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.48" />
+      <rect x="77.8" y="12" width="8.4" height="18" rx="4.2" ry="4.2" fill="#093A44" />
+      <line x1="80.7" y1="16" x2="80.7" y2="24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.48" />
     </g>
+    <g fill="#FFFFFF" opacity="0.95">
+      <rect x="31" y="73" width="14.5" height="9" rx="2.4" ry="2.4" />
+      <rect x="52" y="73" width="14.5" height="9" rx="2.4" ry="2.4" />
+      <rect x="73" y="73" width="14.5" height="9" rx="2.4" ry="2.4" />
+      <rect x="31" y="85.5" width="14.5" height="9" rx="2.4" ry="2.4" />
+      <rect x="52" y="85.5" width="14.5" height="9" rx="2.4" ry="2.4" />
+      <rect x="73" y="85.5" width="14.5" height="9" rx="2.4" ry="2.4" />
+    </g>
+    <path d="M40.5 51 Q47 42.5 53.5 51" fill="none" stroke="#0F2752" stroke-width="3.4" stroke-linecap="round" />
+    <path d="M66.5 51 Q73 42.5 79.5 51" fill="none" stroke="#0F2752" stroke-width="3.4" stroke-linecap="round" />
+    <path d="M55.5 55.5 Q60 59.5 64.5 55.5" fill="none" stroke="#0F2752" stroke-width="2.8" stroke-linecap="round" />
   </g>
 </svg>
