@@ -1,7 +1,7 @@
 {
   "mcpServers": {
-    "tikeo-plani": {
-      "url": "https://plani.art-crea.fr/mcp"
+    "mcp": {
+      "serverUrl": "https://plani.art-crea.fr/mcp"
     }
   }
 }
