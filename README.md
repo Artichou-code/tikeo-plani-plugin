@@ -74,3 +74,17 @@ url = "https://plani.art-crea.fr/mcp"
 - **Privacy Policy**: https://plani.art-crea.fr/confidentialite
 - **Terms (CGU/CGV)**: https://plani.art-crea.fr/cgu
 - **Publisher**: [ART-créa](https://plani.art-crea.fr)
+
+---
+
+## Version française
+
+Pilote ton studio, tes cours, tes rendez-vous 1-to-1, ta billetterie QR, tes carnets de crédits, tes codes promo, tes cartes de fidélité et tes statistiques directement depuis ton assistant IA via le serveur MCP distant **Tikeo & Plani** (`https://plani.art-crea.fr/mcp`).
+
+- **Connexion sécurisée sans clé API** : OAuth 2.1 avec PKCE (`S256`) et enregistrement dynamique RFC 7591 — compatible Antigravity Desktop, CLI, IDE, Mobile et Remote Agents.
+- **Échanges en français** : parle naturellement en français à l’assistant, il te répond en français et simule toujours les modifications (`dry_run`) avant d’écrire.
+- **Exemples de demandes** :
+  - *« Fais l’audit de mon studio et liste ce qu’il manque pour ouvrir en ligne »*
+  - *« Prépare un nouveau cours hebdomadaire avec aperçu `dry_run` avant création »*
+  - *« Résume mes réservations, mon taux de remplissage et mon chiffre d’affaires des 30 derniers jours »*
+- **Support & confidentialité** : `contact@art-crea.fr` · [Politique de confidentialité](https://plani.art-crea.fr/confidentialite) · [CGU / CGV](https://plani.art-crea.fr/cgu)
